@@ -1,10 +1,12 @@
 [
   {
-    "listing": "/blog.html",
+    "listing": "/posts/index.html",
     "items": []
   },
   {
     "listing": "/archive.html",
-    "items": []
+    "items": [
+      "/posts/index.html"
+    ]
   }
 ]

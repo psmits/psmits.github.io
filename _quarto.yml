@@ -12,6 +12,8 @@ website:
     left:
       - text: Two Standard Deviations Studio
         href: tsds/index.qmd
+      - text: Blog
+        href: posts/index.qmd
     right:
       - text: Home
         href: index.qmd

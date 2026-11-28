@@ -6,10 +6,10 @@
       version="2.0">
 <channel>
 <title>Peter D Smits</title>
-<link>https://psmits.github.io/blog.html</link>
-<atom:link href="https://psmits.github.io/blog.xml" rel="self" type="application/rss+xml"/>
+<link>https://psmits.github.io/posts/</link>
+<atom:link href="https://psmits.github.io/posts/index.xml" rel="self" type="application/rss+xml"/>
 <description>This is Peter Smits&#39; personal site.</description>
 <generator>quarto-1.5.57</generator>
-<lastBuildDate>Fri, 27 Nov 2026 23:53:32 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 00:17:15 GMT</lastBuildDate>
 </channel>
 </rss>
